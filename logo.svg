@@ -1,0 +1,19 @@
+<svg width="500" height="500" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background for visibility during design, can be removed -->
+    <rect width="200" height="200" fill="transparent"/>
+    
+    <!-- Recreated TechnoRepairs Circuit Gear -->
+    <path d="M90 40 C60 40 35 65 35 95 C35 125 60 150 90 150 M120 45 L150 45 M130 65 L160 65 M125 85 L155 85 M130 135 L160 135 M140 115 L170 115" 
+          stroke="#1e3a8a" stroke-width="8" fill="none" stroke-linecap="round" />
+    
+    <!-- Connection Points (Blue) -->
+    <circle cx="150" cy="45" r="5" fill="#1e3a8a" />
+    <circle cx="160" cy="65" r="5" fill="#1e3a8a" />
+    <circle cx="155" cy="85" r="5" fill="#1e3a8a" />
+    <circle cx="170" cy="115" r="5" fill="#1e3a8a" />
+    <circle cx="160" cy="135" r="5" fill="#1e3a8a" />
+    
+    <!-- Gear Notches (Red Accent) -->
+    <path d="M45 75 L35 80 L45 85 M38 95 L28 100 L38 105 M45 115 L35 120 L45 125" 
+          stroke="#ef4444" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
